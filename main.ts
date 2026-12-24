@@ -1,5 +1,4 @@
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
-const [name] = readdirSync('/input');
-const lines = readFileSync('/input/' + name, 'utf8').split('\n');
-lines.at(-1) || lines.pop();
-writeFileSync('/output/' + name.slice(0, -3) + '.out', lines.map((line) => [...line].reverse().join('') + '\n').join(''));
+import{readdirSync as r,readFileSync as f,writeFileSync as w}from'node:fs';
+const[n]=r('/input'),l=(f('/input/'+n)+'').split('\n');
+l.at(-1)||l.pop();
+w('/output/'+n.slice(0,-3)+'.out',l.map(x=>[...x].reverse().join('')+'\n').join(''));
